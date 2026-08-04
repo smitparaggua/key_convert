@@ -84,7 +84,7 @@ defmodule KeyConvert do
   end
 
   defp do_camelize(string) when is_binary(string) do
-    tail = string |> Macro.camelize() |> String.slice(1..-1)
+    tail = string |> Macro.camelize() |> String.slice(1..-1//1)
     String.first(string) <> tail
   end
 

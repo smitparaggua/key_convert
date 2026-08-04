@@ -14,10 +14,6 @@ defmodule KeyConvert.MixProject do
       name: "KeyConvert",
       docs: docs(),
       package: package(),
-
-      # Coveralls
-      test_coverage: [tool: ExCoveralls],
-      preferred_cli_env: preferred_cli_env()
     ]
   end
 
@@ -29,8 +25,7 @@ defmodule KeyConvert.MixProject do
 
   defp deps do
     [
-      {:ex_doc, ">= 0.0.0", only: :dev, runtime: false},
-      {:excoveralls, "~> 0.8", only: :test}
+      {:ex_doc, "~> 0.40.0", only: :dev, runtime: false}
     ]
   end
 
@@ -40,15 +35,6 @@ defmodule KeyConvert.MixProject do
       maintainers: ["John Smith Paraggua"],
       licenses: ["MIT"],
       links: %{"GitHub" => @github_url}
-    ]
-  end
-
-  defp preferred_cli_env do
-    [
-      coveralls: :test,
-      "coveralls.detail": :test,
-      "coveralls.post": :test,
-      "coveralls.html": :test
     ]
   end
 
