@@ -2,7 +2,7 @@ defmodule KeyConvert.MixProject do
   use Mix.Project
 
   @github_url "https://github.com/smitparaggua/key_convert"
-  @version "0.5.0"
+  @version "0.6.0"
 
   def project do
     [

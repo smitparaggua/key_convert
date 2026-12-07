@@ -19,7 +19,7 @@ dependencies in `mix.exs`:
 ```elixir
 def deps do
   [
-    {:key_convert, "~> 0.5.0"}
+    {:key_convert, "~> 0.6.0"}
   ]
 end
 ```
